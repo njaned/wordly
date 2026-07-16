@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wordly — Look it up</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=IBM+Plex+Mono:wght@400;600&family=Source+Sans+3:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="masthead-inner">
+        <h1 class="wordmark">Wordly</h1>
+        <p class="tagline">a look-up desk for the words you meet</p>
+        <button
+          id="themeToggle"
+          class="theme-toggle"
+          type="button"
+          aria-label="Toggle dark mode"
+        >
+          <span class="theme-toggle-dot"></span>
+        </button>
+      </div>
+    </header>
+
+    <main class="desk">
+      <section class="search-slip">
+        <form id="searchForm" autocomplete="off">
+          <label for="wordInput" class="slip-label"
+            >entry no. <span id="entryCount">000</span></label
+          >
+          <div class="slip-row">
+            <input
+              type="text"
+              id="wordInput"
+              name="word"
+              placeholder="type a word…"
+              aria-label="Word to search"
+              required
+            />
+            <button type="submit" id="searchBtn">Search</button>
+          </div>
+        </form>
+
+        <div id="savedRow" class="saved-row" aria-live="polite"></div>
+      </section>
+
+      <section id="resultArea" class="result-area" aria-live="polite">
+        <p class="empty-note">
+          Search a word above to open its entry. Try
+          <button class="inline-word" data-word="serendipity">
+            serendipity</button
+          >,
+          <button class="inline-word" data-word="petrichor">petrichor</button>,
+          or <button class="inline-word" data-word="shelf">shelf</button>.
+        </p>
+      </section>
+    </main>
+
+    <footer class="colophon">
+      </p>Built by Daniel Njane</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

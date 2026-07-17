@@ -2,8 +2,6 @@
 
 A single-page dictionary app built for Wordly, an online language-learning platform. Search any English word to see its pronunciation, definitions, example usage, and synonyms — all on one page, no reloads.
 
-Built as the Module 2 JavaScript summative lab at Moringa School.
-
 ## Features
 
 - **Search** — type a word, hit "Look up," get results instantly via the Fetch API

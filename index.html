@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wordly</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="header-title">
+        <h1>Wordly</h1>
+        <p>Define your world</p>
+      </div>
+      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+        💫
+      </button>
+    </header>
+
+    <main class="main-container">
+      <section class="card search-container">
+        <p class="tracker">Entry no: <span id="search-count">0</span></p>
+        <form class="search-bar" id="search-form">
+          <input
+            type="text"
+            id="search-input"
+            placeholder="Enter a word..."
+            required
+            autocomplete="off"
+          />
+          <button type="submit" id="search-button">Search</button>
+        </form>
+        <div class="examples">
+          <button class="example-button" type="button">eloquent</button>
+          <button class="example-button" type="button">exquisite</button>
+          <button class="example-button" type="button">magnificent</button>
+        </div>
+      </section>
+
+      <section class="card hidden" id="result-container" aria-live="polite">
+        <div class="result-head">
+          <h2 id="result-title">Word</h2>
+          <button class="fav-button" id="favourite-button" type="button">
+            ☆ Save
+          </button>
+        </div>
+        <button class="listen-button" id="listen-button" type="button">
+          🔊 Listen
+        </button>
+        <div id="result-definition"></div>
+        <p id="result-synonyms" class="hidden"></p>
+        <a id="result-source" target="_blank" rel="noopener"
+          >Source: Wiktionary</a
+        >
+      </section>
+
+      <section class="card hidden" id="error-container" role="alert">
+        <h2 id="error-title">Error</h2>
+        <p id="error-message"></p>
+      </section>
+
+      <section class="card" id="favourite-container">
+        <h2 id="favourite-title">Favourites</h2>
+        <ul id="favourite-list"></ul>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
